@@ -1,0 +1,1 @@
+print("AI HR Assistant project is ready!")
